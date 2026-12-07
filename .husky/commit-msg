@@ -1,0 +1,1 @@
+npx commit-lint --edit $1
